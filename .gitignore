@@ -1,17 +1,1 @@
-# Python virtual environment
 .venv/
-venv/
-
-# Python cache
-__pycache__/
-*.py[cod]
-
-# Environment variables
-.env
-
-# IDE
-.vscode/
-.idea/
-
-# Piper TTS models
-piper/models/
